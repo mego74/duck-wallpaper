@@ -2,5 +2,3 @@
 .build.log
 *.app/
 .DS_Store
-# personal photo for the frame on the wall
-assets/*.jpg

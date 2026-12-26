@@ -28,7 +28,7 @@ open "Duck Wallpaper.app"
 
 Everything is controlled from the 🦆 in the menu bar: score, sound, start at login, the goose, the thief, the disco, and quitting.
 
-To hang your own photo on the wall, save it as `assets/messi.jpg` and build again.
+To hang your own photo on the wall, replace `assets/messi.jpg` and build again.
 
 ## Good to know
 
